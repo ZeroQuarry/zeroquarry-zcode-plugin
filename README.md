@@ -27,7 +27,7 @@ Rather than duplicating ZeroQuarry's skill documents statically (which would dri
 ## Local installation in ZCode
 
 1. Open **Plugin Marketplace → Add → Add Plugin Marketplace**.
-2. Paste `https://github.com/zeroquarry/zeroquarry-zcode-plugin` and click **Add**.
+2. Paste `https://github.com/ZeroQuarry/zeroquarry-zcode-plugin` and click **Add**.
 3. Open **Personal**, select this marketplace, open **ZeroQuarry**, and click **Install**.
 4. Start a new task; the plugin's MCP server signs in to ZeroQuarry through the browser on first use.
 
