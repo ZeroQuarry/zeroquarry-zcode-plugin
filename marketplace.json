@@ -1,0 +1,19 @@
+{
+  "name": "dev-zeroquarry-zcode-plugin-9d37874c",
+  "plugins": [
+    {
+      "name": "zeroquarry",
+      "source": "./plugins/zeroquarry",
+      "version": "0.1.1",
+      "description": "AI-native application security scanning, dependency vulnerability watch, and live org security policy skills served directly over ZeroQuarry's MCP server.",
+      "displayName": "ZeroQuarry",
+      "displayName_i18n": {
+        "zh-CN": "ZeroQuarry 安全扫描"
+      },
+      "description_i18n": {
+        "zh-CN": "通过 ZeroQuarry MCP 服务进行 AI 原生应用安全扫描、依赖漏洞监测，并动态加载账号级安全技能包与组织安全策略。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}
